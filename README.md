@@ -2,7 +2,7 @@
 
 > A complete design workflow system — though you're welcome to pick just the parts you need.
 
-![LoopFlow Workflow](image/workflow.svg)
+![LoopFlow Workflow](image/workflow.webp)
 
 Built around the Rhino 3D model as the single source of truth, LoopFlow carries a project from schematic design (SD), through design development (DD), to construction documentation (CD). The wider LoopFlow series extends the same model data through three connected paths:
 

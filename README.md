@@ -1,18 +1,29 @@
 ## LoopFlow Series
 
-> A complete design workflow system — though you're welcome to pick just the parts you need.
+> Design freely in Rhino. Keep your data connected.
 
 ![LoopFlow Workflow](image/workflow.webp)
 
-Built around the Rhino 3D model as the single source of truth, LoopFlow carries a project from schematic design (SD), through design development (DD), to construction documentation (CD). The wider LoopFlow series extends the same model data through three connected paths:
+The LoopFlow series is a collection of tools built around Rhino, designed to preserve design freedom while maintaining data continuity across project stages, disciplines, and software.
 
-1. **Design & Documentation** — SD → DD → CD inside Rhino, from the 3D model to 2D Layout documentation &nbsp;( [LoopFlow](https://github.com/ChihyuTsai-Oli/LoopFlow) )
-2. **Rendering** — Rhino 3D Model → [OctaneRender Sync](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Octane-Sync) / [Blender Sync](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Blender-Sync)
-3. **BIM exchange** — Rhino architectural shell as IFC for Revit / Archicad, then BIM IFC back as a Worksession &nbsp;( [MEP Sync](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync) )
+Rather than imposing a fixed workflow, each tool addresses a specific part of the design process. You can use them independently or combine them into your own workflow.
 
-Each project has detailed documentation — or if you'd rather start with a quick overview, [browse the workflow playlists on YouTube](https://www.youtube.com/@Chihyu-Oli/playlists).
+- **[LoopFlow](https://github.com/ChihyuTsai-Oli/LoopFlow)** · Design & Documentation  
+  Maintain continuity between 3D models and 2D drawings, from schematic design (SD) through design development (DD) to construction documentation (CD).
+
+- **[Rhino to MEP](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync)** · Cross-disciplinary Collaboration  
+  Exchange architectural and MEP models through IFC.
+
+- **[Rhino to Blender](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Blender-Sync)** · Visualization & Asset Management  
+  Connect Rhino's design geometry with Blender's visualization and asset workflows.
+
+- **[Rhino to Octane](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Octane-Sync)** · Visualization & Scene Assembly  
+  Connect Rhino's design geometry directly with OctaneRender's rendering environment.
+
+Explore the workflow, concepts, and tools on [ATLAS ｜ LoopFlow](https://chihyu-tsai.com/loopflow/), or browse the [workflow playlists on YouTube](https://www.youtube.com/@Chihyu-Oli/playlists).
 
 ---
 
-I'm an architect and interior designer.
-Everything here was made possible with AI assistance.
+I'm an architect and interior designer exploring design workflows, data continuity, and tool development.
+
+These tools are developed with AI assistance.

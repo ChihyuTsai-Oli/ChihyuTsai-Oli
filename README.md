@@ -4,9 +4,15 @@
 
 ![LoopFlow Workflow](image/workflow.webp)
 
-The LoopFlow series is a collection of tools built around Rhino, designed to preserve design freedom while maintaining data continuity across project stages, disciplines, and software.
+LoopFlow 以 Rhino 為工作流程的核心，保留既有的建模、繪圖與設計方式。你可以依專案需求決定哪些工作交給工具協助，哪些部分自行調整，不必套用固定範本。
 
-Rather than imposing a fixed workflow, each tool addresses a specific part of the design process. You can use them independently or combine them into your own workflow.
+同一份 Rhino 設計模型可作為 2D 圖面、3D 視覺化與 IFC 跨專業協作的共同基礎。各工具可獨立使用，也可組合成自己的流程，讓設計與後續工作保持連續。
+
+LoopFlow places Rhino at the center of the workflow while preserving the way you model, draw, and design. You choose where the tools assist and where to make adjustments yourself, without following a fixed template.
+
+The same Rhino design model can support 2D documentation, 3D visualization, and cross-disciplinary collaboration through IFC. Use each tool independently or combine them into a workflow that keeps your design connected to the work that follows.
+
+[在 ATLAS 參閱 LoopFlow for Rhino 工作架構](https://chihyu-tsai.com/loopflow/rhino/) · [Explore the design approach on ATLAS](https://chihyu-tsai.com/loopflow/rhino/)
 
 - **[LoopFlow](https://github.com/ChihyuTsai-Oli/LoopFlow)** · Design & Documentation  
   Maintain continuity between 3D models and 2D drawings, from schematic design (SD) through design development (DD) to construction documentation (CD).
